@@ -1,0 +1,663 @@
+{
+ "dach": {
+  "byBU": {
+   "Administration": {
+    "cents": 6145568,
+    "idle": 42,
+    "idleCents": 142736,
+    "n": 1899
+   },
+   "IT": {
+    "cents": 1824240,
+    "idle": 8,
+    "idleCents": 23848,
+    "n": 558
+   },
+   "Logistics": {
+    "cents": 4427192,
+    "idle": 29,
+    "idleCents": 91872,
+    "n": 1342
+   },
+   "Management": {
+    "cents": 1632048,
+    "idle": 4,
+    "idleCents": 14960,
+    "n": 506
+   },
+   "Production": {
+    "cents": 12822040,
+    "idle": 67,
+    "idleCents": 229152,
+    "n": 3928
+   },
+   "Sales": {
+    "cents": 9680176,
+    "idle": 53,
+    "idleCents": 184800,
+    "n": 2941
+   },
+   "Service & Installation": {
+    "cents": 7085232,
+    "idle": 39,
+    "idleCents": 142560,
+    "n": 2186
+   }
+  },
+  "byClass": {
+   "Laptop Premium": {
+    "cents": 5356120,
+    "idle": 21,
+    "idleCents": 111936,
+    "n": 1031
+   },
+   "Laptop Standard": {
+    "cents": 13709344,
+    "idle": 72,
+    "idleCents": 321024,
+    "n": 3071
+   },
+   "Smartphone Basic": {
+    "cents": 3849824,
+    "idle": 43,
+    "idleCents": 68728,
+    "n": 2484
+   },
+   "Smartphone Premium": {
+    "cents": 10994016,
+    "idle": 48,
+    "idleCents": 168256,
+    "n": 3158
+   },
+   "Smartphone Standard": {
+    "cents": 7403000,
+    "idle": 58,
+    "idleCents": 159984,
+    "n": 2675
+   },
+   "Tablet Premium": {
+    "cents": 1590424,
+    "idle": 0,
+    "idleCents": 0,
+    "n": 580
+   },
+   "Tablet Standard": {
+    "cents": 713768,
+    "idle": 0,
+    "idleCents": 0,
+    "n": 361
+   }
+  },
+  "byCountry": {
+   "Austria": {
+    "cents": 3869096,
+    "idle": 17,
+    "idleCents": 61160,
+    "n": 1190
+   },
+   "Germany": {
+    "cents": 36073048,
+    "idle": 206,
+    "idleCents": 696872,
+    "n": 11050
+   },
+   "Switzerland": {
+    "cents": 3674352,
+    "idle": 19,
+    "idleCents": 71896,
+    "n": 1120
+   }
+  },
+  "byEntity": {
+   "Brennholt Steuerungen GmbH": {
+    "cents": 5338256,
+    "idle": 30,
+    "idleCents": 92752,
+    "n": 1640
+   },
+   "Corvane Antriebstechnik GmbH": {
+    "cents": 11962544,
+    "idle": 72,
+    "idleCents": 262064,
+    "n": 3650
+   },
+   "Corvane Austria GmbH": {
+    "cents": 3869096,
+    "idle": 17,
+    "idleCents": 61160,
+    "n": 1190
+   },
+   "Corvane Group GmbH": {
+    "cents": 2719288,
+    "idle": 13,
+    "idleCents": 41624,
+    "n": 820
+   },
+   "Halvorsen Pumpen GmbH": {
+    "cents": 8701792,
+    "idle": 48,
+    "idleCents": 156112,
+    "n": 2700
+   },
+   "Merito Hydraulik GmbH": {
+    "cents": 7351168,
+    "idle": 43,
+    "idleCents": 144320,
+    "n": 2240
+   },
+   "Tessar Fluidtechnik AG": {
+    "cents": 3674352,
+    "idle": 19,
+    "idleCents": 71896,
+    "n": 1120
+   }
+  },
+  "byType": {
+   "Laptop": {
+    "cents": 19065464,
+    "idle": 93,
+    "idleCents": 432960,
+    "n": 4102
+   },
+   "Smartphone": {
+    "cents": 22246840,
+    "idle": 149,
+    "idleCents": 396968,
+    "n": 8317
+   },
+   "Tablet": {
+    "cents": 2304192,
+    "idle": 0,
+    "idleCents": 0,
+    "n": 941
+   }
+  },
+  "cents": 43616496,
+  "devices": 13360,
+  "entity12": {
+   "Brennholt Steuerungen GmbH": 630,
+   "Corvane Antriebstechnik GmbH": 1413,
+   "Corvane Austria GmbH": 473,
+   "Corvane Group GmbH": 298,
+   "Halvorsen Pumpen GmbH": 1096,
+   "Merito Hydraulik GmbH": 872,
+   "Tessar Fluidtechnik AG": 403
+  },
+  "idle": 242,
+  "idleCents": 829928,
+  "months12": {
+   "2026-12": 297,
+   "2027-01": 301,
+   "2027-02": 288,
+   "2027-03": 333,
+   "2027-04": 299,
+   "2027-05": 339,
+   "2027-06": 554,
+   "2027-07": 549,
+   "2027-08": 543,
+   "2027-09": 586,
+   "2027-10": 571,
+   "2027-11": 525
+  },
+  "swap": 88,
+  "win12": {
+   "cents": 16928296,
+   "devices": 5185,
+   "to": "2027-12-18"
+  },
+  "win3": {
+   "cents": 2891064,
+   "devices": 886,
+   "to": "2027-03-18"
+  },
+  "win6": {
+   "cents": 5971416,
+   "devices": 1857,
+   "to": "2027-06-18"
+  }
+ },
+ "germany": {
+  "byBU": {
+   "Administration": {
+    "cents": 5120808,
+    "idle": 39,
+    "idleCents": 135696,
+    "n": 1582
+   },
+   "IT": {
+    "cents": 1488344,
+    "idle": 5,
+    "idleCents": 15488,
+    "n": 458
+   },
+   "Logistics": {
+    "cents": 3632728,
+    "idle": 26,
+    "idleCents": 79640,
+    "n": 1098
+   },
+   "Management": {
+    "cents": 1374912,
+    "idle": 4,
+    "idleCents": 14960,
+    "n": 422
+   },
+   "Production": {
+    "cents": 10497960,
+    "idle": 53,
+    "idleCents": 177408,
+    "n": 3205
+   },
+   "Sales": {
+    "cents": 8083856,
+    "idle": 48,
+    "idleCents": 164032,
+    "n": 2465
+   },
+   "Service & Installation": {
+    "cents": 5874440,
+    "idle": 31,
+    "idleCents": 109648,
+    "n": 1820
+   }
+  },
+  "byClass": {
+   "Laptop Premium": {
+    "cents": 4422528,
+    "idle": 17,
+    "idleCents": 89144,
+    "n": 853
+   },
+   "Laptop Standard": {
+    "cents": 11360008,
+    "idle": 58,
+    "idleCents": 258280,
+    "n": 2543
+   },
+   "Smartphone Basic": {
+    "cents": 3187800,
+    "idle": 38,
+    "idleCents": 60368,
+    "n": 2055
+   },
+   "Smartphone Premium": {
+    "cents": 9023344,
+    "idle": 43,
+    "idleCents": 151184,
+    "n": 2589
+   },
+   "Smartphone Standard": {
+    "cents": 6111160,
+    "idle": 50,
+    "idleCents": 137896,
+    "n": 2207
+   },
+   "Tablet Premium": {
+    "cents": 1358016,
+    "idle": 0,
+    "idleCents": 0,
+    "n": 494
+   },
+   "Tablet Standard": {
+    "cents": 610192,
+    "idle": 0,
+    "idleCents": 0,
+    "n": 309
+   }
+  },
+  "byCountry": {
+   "Germany": {
+    "cents": 36073048,
+    "idle": 206,
+    "idleCents": 696872,
+    "n": 11050
+   }
+  },
+  "byEntity": {
+   "Brennholt Steuerungen GmbH": {
+    "cents": 5338256,
+    "idle": 30,
+    "idleCents": 92752,
+    "n": 1640
+   },
+   "Corvane Antriebstechnik GmbH": {
+    "cents": 11962544,
+    "idle": 72,
+    "idleCents": 262064,
+    "n": 3650
+   },
+   "Corvane Group GmbH": {
+    "cents": 2719288,
+    "idle": 13,
+    "idleCents": 41624,
+    "n": 820
+   },
+   "Halvorsen Pumpen GmbH": {
+    "cents": 8701792,
+    "idle": 48,
+    "idleCents": 156112,
+    "n": 2700
+   },
+   "Merito Hydraulik GmbH": {
+    "cents": 7351168,
+    "idle": 43,
+    "idleCents": 144320,
+    "n": 2240
+   }
+  },
+  "byType": {
+   "Laptop": {
+    "cents": 15782536,
+    "idle": 75,
+    "idleCents": 347424,
+    "n": 3396
+   },
+   "Smartphone": {
+    "cents": 18322304,
+    "idle": 131,
+    "idleCents": 349448,
+    "n": 6851
+   },
+   "Tablet": {
+    "cents": 1968208,
+    "idle": 0,
+    "idleCents": 0,
+    "n": 803
+   }
+  },
+  "cents": 36073048,
+  "devices": 11050,
+  "entity12": {
+   "Brennholt Steuerungen GmbH": 630,
+   "Corvane Antriebstechnik GmbH": 1413,
+   "Corvane Group GmbH": 298,
+   "Halvorsen Pumpen GmbH": 1096,
+   "Merito Hydraulik GmbH": 872
+  },
+  "idle": 206,
+  "idleCents": 696872,
+  "months12": {
+   "2026-12": 250,
+   "2027-01": 259,
+   "2027-02": 239,
+   "2027-03": 271,
+   "2027-04": 264,
+   "2027-05": 263,
+   "2027-06": 469,
+   "2027-07": 442,
+   "2027-08": 457,
+   "2027-09": 489,
+   "2027-10": 473,
+   "2027-11": 433
+  },
+  "swap": 75,
+  "win12": {
+   "cents": 14104552,
+   "devices": 4309,
+   "to": "2027-12-18"
+  },
+  "win3": {
+   "cents": 2447368,
+   "devices": 748,
+   "to": "2027-03-18"
+  },
+  "win6": {
+   "cents": 4984936,
+   "devices": 1546,
+   "to": "2027-06-18"
+  }
+ },
+ "group": {
+  "byBU": {
+   "Administration": {
+    "cents": 7895096,
+    "idle": 49,
+    "idleCents": 162536,
+    "n": 2521
+   },
+   "IT": {
+    "cents": 2261072,
+    "idle": 10,
+    "idleCents": 30360,
+    "n": 715
+   },
+   "Logistics": {
+    "cents": 5711200,
+    "idle": 35,
+    "idleCents": 107360,
+    "n": 1808
+   },
+   "Management": {
+    "cents": 2153096,
+    "idle": 7,
+    "idleCents": 23672,
+    "n": 693
+   },
+   "Production": {
+    "cents": 17005120,
+    "idle": 83,
+    "idleCents": 280632,
+    "n": 5411
+   },
+   "Sales": {
+    "cents": 12497848,
+    "idle": 72,
+    "idleCents": 238216,
+    "n": 3960
+   },
+   "Service & Installation": {
+    "cents": 9068312,
+    "idle": 44,
+    "idleCents": 159104,
+    "n": 2892
+   }
+  },
+  "byClass": {
+   "Laptop Premium": {
+    "cents": 5853936,
+    "idle": 24,
+    "idleCents": 127600,
+    "n": 1127
+   },
+   "Laptop Standard": {
+    "cents": 14786728,
+    "idle": 76,
+    "idleCents": 337568,
+    "n": 3313
+   },
+   "Smartphone Basic": {
+    "cents": 5636928,
+    "idle": 59,
+    "idleCents": 94072,
+    "n": 3636
+   },
+   "Smartphone Premium": {
+    "cents": 16073376,
+    "idle": 71,
+    "idleCents": 250448,
+    "n": 4618
+   },
+   "Smartphone Standard": {
+    "cents": 10886480,
+    "idle": 70,
+    "idleCents": 192192,
+    "n": 3935
+   },
+   "Tablet Premium": {
+    "cents": 2289936,
+    "idle": 0,
+    "idleCents": 0,
+    "n": 836
+   },
+   "Tablet Standard": {
+    "cents": 1064360,
+    "idle": 0,
+    "idleCents": 0,
+    "n": 535
+   }
+  },
+  "byCountry": {
+   "Austria": {
+    "cents": 3869096,
+    "idle": 17,
+    "idleCents": 61160,
+    "n": 1190
+   },
+   "Belgium": {
+    "cents": 3432968,
+    "idle": 16,
+    "idleCents": 58696,
+    "n": 1040
+   },
+   "Germany": {
+    "cents": 36073048,
+    "idle": 206,
+    "idleCents": 696872,
+    "n": 11050
+   },
+   "Netherlands": {
+    "cents": 9542280,
+    "idle": 42,
+    "idleCents": 113256,
+    "n": 3600
+   },
+   "Switzerland": {
+    "cents": 3674352,
+    "idle": 19,
+    "idleCents": 71896,
+    "n": 1120
+   }
+  },
+  "byEntity": {
+   "Brennholt Steuerungen GmbH": {
+    "cents": 5338256,
+    "idle": 30,
+    "idleCents": 92752,
+    "n": 1640
+   },
+   "Corvane Antriebstechnik GmbH": {
+    "cents": 11962544,
+    "idle": 72,
+    "idleCents": 262064,
+    "n": 3650
+   },
+   "Corvane Austria GmbH": {
+    "cents": 3869096,
+    "idle": 17,
+    "idleCents": 61160,
+    "n": 1190
+   },
+   "Corvane Benelux B.V.": {
+    "cents": 4172168,
+    "idle": 22,
+    "idleCents": 61160,
+    "n": 1590
+   },
+   "Corvane Group GmbH": {
+    "cents": 2719288,
+    "idle": 13,
+    "idleCents": 41624,
+    "n": 820
+   },
+   "Halvorsen Belgium NV": {
+    "cents": 3432968,
+    "idle": 16,
+    "idleCents": 58696,
+    "n": 1040
+   },
+   "Halvorsen Pumpen GmbH": {
+    "cents": 8701792,
+    "idle": 48,
+    "idleCents": 156112,
+    "n": 2700
+   },
+   "Merito Hydraulik GmbH": {
+    "cents": 7351168,
+    "idle": 43,
+    "idleCents": 144320,
+    "n": 2240
+   },
+   "Ondra Automation B.V.": {
+    "cents": 5370112,
+    "idle": 20,
+    "idleCents": 52096,
+    "n": 2010
+   },
+   "Tessar Fluidtechnik AG": {
+    "cents": 3674352,
+    "idle": 19,
+    "idleCents": 71896,
+    "n": 1120
+   }
+  },
+  "byType": {
+   "Laptop": {
+    "cents": 20640664,
+    "idle": 100,
+    "idleCents": 465168,
+    "n": 4440
+   },
+   "Smartphone": {
+    "cents": 32596784,
+    "idle": 200,
+    "idleCents": 536712,
+    "n": 12189
+   },
+   "Tablet": {
+    "cents": 3354296,
+    "idle": 0,
+    "idleCents": 0,
+    "n": 1371
+   }
+  },
+  "cents": 56591744,
+  "devices": 18000,
+  "entity12": {
+   "Brennholt Steuerungen GmbH": 630,
+   "Corvane Antriebstechnik GmbH": 1413,
+   "Corvane Austria GmbH": 473,
+   "Corvane Benelux B.V.": 598,
+   "Corvane Group GmbH": 298,
+   "Halvorsen Belgium NV": 419,
+   "Halvorsen Pumpen GmbH": 1096,
+   "Merito Hydraulik GmbH": 872,
+   "Ondra Automation B.V.": 782,
+   "Tessar Fluidtechnik AG": 403
+  },
+  "idle": 300,
+  "idleCents": 1001880,
+  "months12": {
+   "2026-12": 407,
+   "2027-01": 407,
+   "2027-02": 396,
+   "2027-03": 432,
+   "2027-04": 424,
+   "2027-05": 434,
+   "2027-06": 755,
+   "2027-07": 738,
+   "2027-08": 724,
+   "2027-09": 782,
+   "2027-10": 755,
+   "2027-11": 730
+  },
+  "swap": 110,
+  "win12": {
+   "cents": 21982312,
+   "devices": 6984,
+   "to": "2027-12-18"
+  },
+  "win3": {
+   "cents": 3787080,
+   "devices": 1210,
+   "to": "2027-03-18"
+  },
+  "win6": {
+   "cents": 7762832,
+   "devices": 2500,
+   "to": "2027-06-18"
+  }
+ },
+ "groupCents": 56591744,
+ "groupDevices": 18000,
+ "refDate": "2026-12-18"
+}
